@@ -72,6 +72,7 @@ jobs:
           name: ui
           path: ${{ github.workspace }}/ui/dist
 
+
   build_linux_amd64:
     name: Build for Linux (amd64)
     needs: [gen_version,build_ui]
